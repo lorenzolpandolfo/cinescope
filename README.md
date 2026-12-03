@@ -56,11 +56,11 @@ cinescope/
 ├── server/                 # Express + TypeScript
 │   ├── src/
 │   │   ├── config/         # Ambiente e conexão com o MongoDB
-│   │   ├── controllers/    # Regras de cada rota
+│   │   ├── controllers/    # Camada HTTP das rotas
 │   │   ├── middlewares/    # Autenticação, validação e erros
 │   │   ├── models/         # User e Movie
 │   │   ├── routes/         # Rotas REST
-│   │   ├── services/       # Integração com o TMDB
+│   │   ├── services/       # Regras de negócio e integração com o TMDB
 │   │   └── utils/          # AppError, mappers e helpers
 │   └── Dockerfile          # Build e execução da API
 ├── docker-compose.yaml     # MongoDB, backend e frontend
